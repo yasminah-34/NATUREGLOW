@@ -1,0 +1,41 @@
+body{
+    background-color: #e2e8dd;
+    color: #344E41
+}
+header{
+    background-color: rgb(68, 122, 68);
+    padding: 1em;
+    justify-content: space-between;
+    align-items: flex-end;
+}
+h1{
+    text-align: center;  
+}
+nav ul {
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+  }
+nav li {
+    display: inline-block;
+    margin-right: 16px;
+    justify-content: space-between;
+  }
+a{
+    display: inline-block;
+    background-color: rgb(68, 122, 68);
+    padding: 3px;
+    color:  #e6decf;
+    text-decoration: none;
+    font-family: 'Courier New', Courier, monospace;
+    border: none;
+    border-radius: 25px;
+}
+a:hover{
+    background-color: #344e41;
+}
+#id{
+   background-color:  #e2e8dd;
+   color: #344e41;
+
+}
