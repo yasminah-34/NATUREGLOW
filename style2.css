@@ -1,6 +1,6 @@
 body{
     background-color: #e2e8dd;
-    color: #344E41
+    color: #344E41;
 }
 header{
     background-color: rgb(68, 122, 68);
@@ -10,6 +10,7 @@ header{
 }
 h1{
     text-align: center;  
+    font-size: 20px;
 }
 nav ul {
     list-style-type: none;
@@ -30,6 +31,7 @@ a{
     font-family: 'Courier New', Courier, monospace;
     border: none;
     border-radius: 25px;
+    font-size: 20px;
 }
 a:hover{
     background-color: #344e41;
@@ -38,4 +40,15 @@ a:hover{
    background-color:  #e2e8dd;
    color: #344e41;
 
+}
+h2{
+    font-size: 30px;
+    color: #437059;
+}
+h3{
+    font-size: 25px;
+    color: #344E41
+}
+li{
+    font-size: 20px;
 }
