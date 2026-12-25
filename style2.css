@@ -52,3 +52,15 @@ h3{
 li{
     font-size: 20px;
 }
+label{
+    color:#437059;
+    font-weight: bold;
+}
+body{
+    color: #437059;
+    padding: 12px 22px;
+    border: none;
+    border-radius: 6px;
+    font-size: 20px;
+    margin: 15px 10px;
+}
